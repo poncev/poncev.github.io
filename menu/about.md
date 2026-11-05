@@ -4,61 +4,74 @@ title: About me
 permalink: /about
 ---
 
-My name is Felipe Eduardo Ponce Vanegas, and I am a postdoc at the 
-*Basque Center for Applied Mathematics* (<a href="https://www.bcamath.org/en" target="_blank">BCAM</a>).
-I am interested in industrial applications of mathematics, in particular,
-to advanced manufacturing.
-My office is located at the Aeronautics Advanced Manufacturing Center (<a href="https://cfaa.eus/en/" target="_blank">CFAA</a>) in the Basque Country Technology Park.
+My name is Felipe Eduardo Ponce Vanegas, and I am a [Momentum MSCA](https://momentummsca.mta.hu/) fellow at the
+Department of Applied Mechanics in the Budapest University of Technology and Economics ([BME](https://mm.bme.hu/)).
+I am part of the [Machine Tool Vibration](https://www.mm.bme.hu/sci/MTABMECONWIB/) Momentum research group led by [Zoltán Dombóvári](https://www.mm.bme.hu/~dombovari/).
 
-BCAM signed a collaboration agreement with CFAA, <a href="https://www.ideko.es/" target="_blank">IDEKO</a>, and <a href="https://www.imh.eus/en" target="_blank">IMH Campus</a>
-with the objective of promoting new projects on digitalization and AI in the context of Industry 4.0 and sustainability, and
-my work is framed within this collaboration.
+## Career Overview
 
-## First stages of my career
+### Education
 
-I finished my BSc. in Chemistry, and during my thesis --- supervised by Édgar Delgado at the
-National University of Colombia, sede Bogotá ---
+I did my BSc in Chemistry, and during my thesis --- supervised by [Édgar Delgado](https://edgardelgadomejia.weebly.com/) at the
+National University of Colombia, Bogotá campus ---
 I developed a material to remove fluoride from water.
 The objective of the project was to provide safe drinking water to poor communities with limited access to other sources of water.
 The material has a high efficiency of removal, it is affordable, easy to manufacture, and harmless to the human body, so
 we decided to patent it.
 
-Late during my BSc., I noticed that I enjoyed more spending my time doing math, 
-even though I felt the lab was a great place to discover and create new materials for the benefit of people.
-Finally, I decided to pursue a Master in applied mathematics,
+Later in college I gradually started to spend more time doing math, 
+even though I thought the lab was a great place to discover and create new materials for the benefit of people.
+In the end, I decided to pursue a Master in applied mathematics,
 working on problems of existence and uniqueness of solutions for equations describing elastic bodies.
-I was excited when I found that the Calderón--Zygmund theory allows us to prove very general theorems
+I was excited when I found that the Calderón--Zygmund theory could be used to prove very general theorems
 of existence and uniqueness, which
-was the content of my thesis <a href="https://repositorio.unal.edu.co/handle/unal/60074" target="_blank">Minimization of energy functionals in elasticity</a>,
-supervised by Leonid Lebedev; see also [my first paper](#rendon).
+became my thesis [Minimization of energy functionals in elasticity](https://repositorio.unal.edu.co/handle/unal/60074),
+directed by [Leonid Lebedev](https://ciencias.bogota.unal.edu.co/docente/lebedev-leonid/).
 
 Continuing at the National University of Colombia,
-I did my PhD thesis on Harmonic Analysis, under the supervision of
-<a href="https://www.uam.es/ciencias/facultad/departamentos/matematicas/listado-pdi/javier-ramos-maravall/f1-1606971996790" target="_blank"> Javier Ramos </a>
+my PhD topic was Restriction Theory in Harmonic Analysis.
+I worked under the supervision of
+[Javier Ramos](https://www.uam.es/ciencias/facultad/departamentos/matematicas/listado-pdi/javier-ramos-maravall/f1-1606971996790)
 and
-<a href="https://scholar.google.com/citations?user=8QupxaoAAAAJ&hl=en" target="_blank"> Germán Fonseca</a>.
-My thesis was on the problem of restriction of the Fourier transform, and
-it is available in
-<a href="https://repositorio.unal.edu.co/handle/unal/63368" target="_blank"> this link</a>.
-The main result of my thesis was a sharp estimation for a trilinear restriction inequality for the saddle;
-see [here](#phd).
+[Germán Fonseca](https://scholar.google.com/citations?user=8QupxaoAAAAJ&hl=en).
+My thesis is available at the University's [repository](https://repositorio.unal.edu.co/handle/unal/63368).
+My main result was a sharp estimation for a trilinear restriction inequality for the saddle.
 
-## My initial work at BCAM
+### Basque Center for Applied Mathematics (BCAM)
 
-I was initially hired by BCAM to work with <a href="https://www.ikerbasque.net/es/pedro-caro" target="_blank"> Pedro Caro</a>,
-and I started my job applying restriction theory to inverse problems.
-Later, I got interested in the problem of pointwise convergence of solutions of dispersive equations to the initial data; see, for example, [this paper](#fractalD).
-In general, I worked on analysis and PDEs, but
-gradually my interests began to shift towards applied mathematics.
-My last event within the Analysis community was at Oberwolfach (3 July -- 9 July, 2022).
+I entered [BCAM](https://www.bcamath.org/en) to work on application of restriction theory to inverse problems
+as part of [Pedro Caro](https://www.ikerbasque.net/es/pedro-caro)'s team.
+Later, I collaborated with [Luis Vega](https://en.wikipedia.org/wiki/Luis_Vega_(mathematician))
+on the analysis of fluctuations of solutions to the Schrödinger equation
+when the initial datum is a Dirac comb.
+I also had a fruitful collaboration with [Daniel Eceizabarrena](https://sites.google.com/view/deceizabarrena)
+on the study of pointwise convergence of solution to
+dispersive equations to the initial datum.
+However, early in 2022, my interests began to shift towards applied mathematics.
+By the way, during this time I gave a [Git course for mathematicians](https://gitlab.bcamath.org/fponce/git-for-mathematicians/-/tree/main)
+focused on collaborative writing using LaTeX.
+My last event within the Analysis community was at Oberwolfach (3 -- 9 July 2022).
 
-## Current interests
+After an exhausting solo search for new research directions,
+I told Luis Vega about my struggles, and
+he was eager to support my new ventures.
+He introduced me to [Luis Norberto López de Lacalle](https://ekoizpen-zientifikoa.ehu.eus/investigadores/125868/detalle?lang=en),
+the scientific director of the [Aeronautics Advanced Manufacturing Center](https://cfaa.eus/en/) (CFAA),
+and it marked the beginning of a new stage in my career.
 
-Nowadays, I work in modelling and monitoring of manufacturing processes.
-In general, I try to pay attention to all the problems engineers pose to me, or I notice.
-For example, how to avoid undesirable tool vibrations during cutting processes.
+Eventually, I moved my office to CFAA, and
+my position at BCAM lay within a collaboration agreement between BCAM, CFAA,
+[IDEKO](https://www.ideko.es/), and
+[IMH Campus](https://www.imh.eus/en),
+with the objective of promoting new projects on digitalization and AI in the context of Industry 4.0 and sustainability.
 
-Also, check out this <a href="https://gitlab.bcamath.org/fponce/git-for-mathematicians/-/tree/main" target="_blank"> git course </a> I gave at BCAM.
+
+### Current interests
+
+I work in modelling and monitoring of manufacturing processes.
+There are many interesting and challenging problems in manufacturing
+with sizable societal, environmental, and economic impact.
+My focus now is on modelling and analysis of metal cutting operations.
 
 ## List of papers
 
